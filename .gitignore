@@ -1,0 +1,17 @@
+# Abhängigkeiten und Build-Ergebnisse
+node_modules/
+target/
+bin/
+obj/
+*.class
+
+# Zugangsdaten
+.env
+passwort.txt
+*.key
+
+# Betriebssystem und Editor
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
